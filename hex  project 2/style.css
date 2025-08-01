@@ -1,0 +1,74 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background-color: rgb(43, 131, 226);
+ }
+
+.todo-container {
+  max-width: 800px;
+  margin: 60px auto;
+  background: #fff;
+  padding: 50px;
+  /* box-shadow: 0 0 10px rgba(0,0,0,0.1); */
+}
+
+h1 {
+  text-align:center;
+  color: #333;
+}
+
+#taskInput {
+  width: 70%;
+  padding: 10px;
+  border: 2px solid black;
+  border-radius: 4px;
+}
+
+#addTaskBtn {
+  padding: 10px 15px;
+  margin-left: 10px;
+  background-color: #28a745;
+  color: white;
+  border: none;
+  border-radius: 7px;
+  cursor: pointer;
+}
+
+#addTaskBtn:hover {
+  background-color: #452188;
+}
+
+#taskList {
+  list-style-type: none;
+  padding: 0;
+  margin-top: 20px;
+}
+
+#taskList li {
+  padding: 10px;
+  background: #f9f9f9;
+  border-bottom: 1px solid #ddd;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* this use to completed task */
+#taskList li.completed span {
+  text-decoration:line-through;
+  color: #888;
+}
+
+.delete-btn {
+  background: #dc3545;
+  color: white;
+  border: none;
+  padding: 5px 8px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.delete-btn:hover {
+  background: #2349c8;
+}
